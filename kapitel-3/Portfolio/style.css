@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Hurricane&family=Ribeye+Marrow&display=swap');
+/* Enkel CSS-reset */
+html {
+    box-sizing: border-box;
+}
+*, *:before, *:after {
+    box-sizing: inherit;
+}
+body, h1, h2, h3, h4, h5, h6, p, ul {
+    margin: 0;
+    padding: 0;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+:root{
+    --ink-black: #0d1321ff;
+--deep-space-blue: #1d2d44ff;
+--blue-slate: #3e5c76ff;
+--dusty-denim: #748cabff;
+--eggshell: #f0ebd8ff;
+}
+body{
+    width: auto;
+    background-color: #748cabff;
+}
+.kontainer{
+    border-radius: 30px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    width: 1200px;
+    padding: 50px;
+    background-color: #3e5c76ff;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+    border-style: solid;
+    border-color: #0d1321ff;
+}
+h1{
+    text-align: center;
+    font-family: "Hurricane", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+.Förtext{
+    text-align: center;
+    font-family: "Ribeye Marrow", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.ruta{
+    width: 350px;
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 30px;
+    background-color: #1d2d44ff;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 5px;
+    border-style: solid;
+    border-color: #0d1321ff;
+}
+.ruta2{
+    width: 1100px;
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 30px;
+    background-color: #1d2d44ff;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 5px;
+    border-style: solid;
+    border-color: #0d1321ff;
+}
+img{
+    border-radius: 15px;
+    border-style: solid;
+    border-color: #0d1321ff;
+
+}
+.ruta1{
+    text-align: center;
+    width: 300px;
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 30px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: var(--eggshell);
+    display: flex;
+    gap: 50px;
+}
+ul{
+    width: 1000px;
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 30px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: var(--eggshell);
+    border-radius: 5px;
+    border-style: solid;
+    border-color: #0d1321ff;
+}
+.box{
+    display: flex;
+    gap: 50px;
+}
+h3{
+    font-family: "Hurricane", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+h2{
+    font-family: "Hurricane", cursive;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+}

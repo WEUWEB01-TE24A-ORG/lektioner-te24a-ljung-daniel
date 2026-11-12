@@ -36,6 +36,8 @@ body{
     gap: 50px;
 }
 .kontainer{
+    border-radius: 30px;
+    margin-top: 50px;
     width: 900px;
     padding: 50px;
     background-color: #aec3b0ff;
