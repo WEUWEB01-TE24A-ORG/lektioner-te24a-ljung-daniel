@@ -1,0 +1,60 @@
+
+
+/* Enkel CSS-reset */
+html {
+    box-sizing: border-box;
+}
+*, *:before, *:after {
+    box-sizing: inherit;
+}
+body, h1, h2, h3, h4, h5, h6, p, ul {
+    margin: 0;
+    padding: 0;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+body{
+    background-color: #b19fee;
+    text-align: center;
+}
+.ruta{
+    width: 100px;
+    height: 100px;
+    background-color: #fff;
+    margin: 50px auto;
+}
+.ruta:hover{
+    animation: change-form 1s infinite;
+}
+body:has(.ruta:hover){
+    animation: change-color 1ms infinite;
+}
+
+@keyframes change-color {
+    0% {
+background-color: #ffffff;
+    }
+    50%{
+background-color: #000000;
+    }
+    100% {
+background-color: #ffffff;
+}
+}
+@keyframes change-form {
+    0%{
+        border-radius: 0px;
+        width: 100px;
+    }
+    50%{
+        border-radius: 50px;
+        width: 200px;
+    }
+    100%{
+        border-radius: 0px;
+        width: 100px;
+    }
+}
