@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Hurricane&family=Ribeye+Marrow&display=swap');
+
+/* Enkel CSS-reset */
+html {
+    box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: inherit;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul {
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+:root {
+    --space-indigo: #283044ff;
+    --steel-blue: #78a1bbff;
+    --mint-cream: #ebf5eeff;
+    --khaki-beige: #bfa89eff;
+    --taupe: #8b786dff;
+}
+
+body {
+    background-color: #bfa89eff;
+}
+
+.kontainer {
+    background-color: #8b786dff;
+    width: 800px;
+    margin: auto;
+    padding: 30px;
+}
+
+header {
+    h1 {
+        font-family: "Hurricane", cursive;
+        text-align: center;
+        font-size: 70px;
+        margin: 20px;
+    }
+
+    nav {
+        text-align: center;
+        a {
+            background-color: #283044ff;
+            color: #78a1bbff;
+            text-decoration: none;
+            padding: 5px;
+            border-radius: 5px;
+            border-style: solid;
+            border-color: #78a1bbff;
+            
+        }
+        a:hover{
+            background-color: #ffffff;
+        }
+        a.aktiv{
+            background-color: #fff;
+        }
+    }
+}
+
+main {
+    h2 {
+        font-family: "Hurricane", cursive;
+        margin-top: 20px;
+        text-align: center;
+    }
+
+    figure {
+        width: 400px;
+        padding: 20px;
+        background-color: #bfa89eff;
+        margin: auto;
+        border-radius: 5px;
+        border-style: solid;
+        border-color: #283044ff;
+        margin-bottom: 20px;
+        img {
+            width: 600px;
+            border-radius: 5px;
+            border-style: solid;
+            border-color: #283044ff;
+        }
+
+        figcaption {
+            font-family: "Ribeye Marrow", serif;
+
+        }
+
+        p {
+            font-family: "Ribeye Marrow", serif;
+        }
+    }
+}
+
+p {
+    font-family: "Ribeye Marrow", serif;
+}
+
+footer {
+    p {
+        font-family: "Ribeye Marrow", serif;
+    }
+}
