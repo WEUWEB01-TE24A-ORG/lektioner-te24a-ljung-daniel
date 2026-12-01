@@ -58,6 +58,7 @@ header {
 
     nav {
         text-align: center;
+
         a {
             background-color: #283044ff;
             color: #78a1bbff;
@@ -66,12 +67,14 @@ header {
             border-radius: 5px;
             border-style: solid;
             border-color: #78a1bbff;
-            
+
         }
-        a:hover{
+
+        a:hover {
             background-color: #ffffff;
         }
-        a.aktiv{
+
+        a.aktiv {
             background-color: #fff;
         }
     }
@@ -93,6 +96,7 @@ main {
         border-style: solid;
         border-color: #283044ff;
         margin-bottom: 20px;
+
         img {
             width: 600px;
             border-radius: 5px;
