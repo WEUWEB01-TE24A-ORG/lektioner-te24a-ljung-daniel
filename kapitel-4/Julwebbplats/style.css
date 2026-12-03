@@ -169,7 +169,7 @@ footer {
     height: 450px;
 }
 
-body:hover {
+body {
     animation: change-color 3s infinite
 }
 
@@ -186,6 +186,10 @@ body:hover {
         background-color: #ad080fff;
     }
 }
-audio{
-    
+
+audio {
+    width: 400px;
+    margin: 16px;
+    border-radius: 10px;
+    background-color: #f3f4f6;
 }
