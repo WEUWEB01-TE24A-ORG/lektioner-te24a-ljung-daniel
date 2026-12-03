@@ -174,13 +174,18 @@ body:hover {
 }
 
 @keyframes change-color {
-    0%{
+    0% {
         background-color: #ad080fff;
     }
-    50%{
+
+    50% {
         background-color: #2b6a4dff;
     }
-    100%{
+
+    100% {
         background-color: #ad080fff;
     }
+}
+audio{
+    
 }
